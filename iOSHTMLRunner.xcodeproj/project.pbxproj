@@ -1,0 +1,418 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		4F0000000000000000000016 = {
+			isa = PBXBuildFile;
+			fileRef = 4F0000000000000000000015;
+		};
+		4F0000000000000000000018 = {
+			isa = PBXBuildFile;
+			fileRef = 4F0000000000000000000017;
+		};
+		4F000000000000000000001A = {
+			isa = PBXBuildFile;
+			fileRef = 4F0000000000000000000019;
+		};
+		4F000000000000000000001C = {
+			isa = PBXBuildFile;
+			fileRef = 4F000000000000000000001B;
+		};
+		4F000000000000000000001E = {
+			isa = PBXBuildFile;
+			fileRef = 4F000000000000000000001D;
+		};
+		4F0000000000000000000020 = {
+			isa = PBXBuildFile;
+			fileRef = 4F000000000000000000001F;
+		};
+		4F0000000000000000000022 = {
+			isa = PBXBuildFile;
+			fileRef = 4F0000000000000000000021;
+		};
+		4F0000000000000000000024 = {
+			isa = PBXBuildFile;
+			fileRef = 4F0000000000000000000023;
+		};
+		4F0000000000000000000026 = {
+			isa = PBXBuildFile;
+			fileRef = 4F0000000000000000000025;
+		};
+		4F0000000000000000000028 = {
+			isa = PBXBuildFile;
+			fileRef = 4F0000000000000000000027;
+		};
+		4F000000000000000000002A = {
+			isa = PBXBuildFile;
+			fileRef = 4F0000000000000000000029;
+		};
+		4F000000000000000000002D = {
+			isa = PBXBuildFile;
+			fileRef = 4F000000000000000000002C;
+		};
+		4F0000000000000000000015 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = iOSHTMLRunnerApp.swift;
+			path = iOSHTMLRunner/App/iOSHTMLRunnerApp.swift;
+			sourceTree = "<group>";
+		};
+		4F0000000000000000000017 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = ContentView.swift;
+			path = iOSHTMLRunner/App/ContentView.swift;
+			sourceTree = "<group>";
+		};
+		4F0000000000000000000019 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = HTMLFile.swift;
+			path = iOSHTMLRunner/Models/HTMLFile.swift;
+			sourceTree = "<group>";
+		};
+		4F000000000000000000001B = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = ProjectStore.swift;
+			path = iOSHTMLRunner/Models/ProjectStore.swift;
+			sourceTree = "<group>";
+		};
+		4F000000000000000000001D = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = CodeEditorView.swift;
+			path = iOSHTMLRunner/Editor/CodeEditorView.swift;
+			sourceTree = "<group>";
+		};
+		4F000000000000000000001F = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = EditorTextView.swift;
+			path = iOSHTMLRunner/Editor/EditorTextView.swift;
+			sourceTree = "<group>";
+		};
+		4F0000000000000000000021 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = SyntaxHighlighter.swift;
+			path = iOSHTMLRunner/Editor/SyntaxHighlighter.swift;
+			sourceTree = "<group>";
+		};
+		4F0000000000000000000023 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = CompletionEngine.swift;
+			path = iOSHTMLRunner/Editor/CompletionEngine.swift;
+			sourceTree = "<group>";
+		};
+		4F0000000000000000000025 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = WebViewContainer.swift;
+			path = iOSHTMLRunner/WebView/WebViewContainer.swift;
+			sourceTree = "<group>";
+		};
+		4F0000000000000000000027 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = ConsoleBridge.swift;
+			path = iOSHTMLRunner/WebView/ConsoleBridge.swift;
+			sourceTree = "<group>";
+		};
+		4F0000000000000000000029 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = ConsolePanel.swift;
+			path = iOSHTMLRunner/Console/ConsolePanel.swift;
+			sourceTree = "<group>";
+		};
+		4F000000000000000000002B = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.xml;
+			name = Info.plist;
+			path = iOSHTMLRunner/Resources/Info.plist;
+			sourceTree = "<group>";
+		};
+		4F000000000000000000002C = {
+			isa = PBXFileReference;
+			lastKnownFileType = folder.assetcatalog;
+			name = Assets.xcassets;
+			path = iOSHTMLRunner/Resources/Assets.xcassets;
+			sourceTree = "<group>";
+		};
+		4F000000000000000000000B = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInArchive = YES;
+			name = iOSHTMLRunner.app;
+			path = "$(BUILT_PRODUCTS_DIR)/iOSHTMLRunner.app";
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		4F0000000000000000000003 = {
+			isa = PBXGroup;
+			children = (
+				4F0000000000000000000005,
+				4F0000000000000000000006,
+				4F0000000000000000000007,
+				4F0000000000000000000008,
+				4F0000000000000000000009,
+				4F000000000000000000000A,
+				4F0000000000000000000004,
+			);
+			name = iOSHTMLRunner;
+			sourceTree = "<group>";
+		};
+		4F0000000000000000000004 = {
+			isa = PBXGroup;
+			children = (
+				4F000000000000000000000B,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4F0000000000000000000005 = {
+			isa = PBXGroup;
+			children = (
+				4F0000000000000000000015,
+				4F0000000000000000000017,
+			);
+			name = App;
+			sourceTree = "<group>";
+		};
+		4F0000000000000000000006 = {
+			isa = PBXGroup;
+			children = (
+				4F0000000000000000000019,
+				4F000000000000000000001B,
+			);
+			name = Models;
+			sourceTree = "<group>";
+		};
+		4F0000000000000000000007 = {
+			isa = PBXGroup;
+			children = (
+				4F000000000000000000001D,
+				4F000000000000000000001F,
+				4F0000000000000000000021,
+				4F0000000000000000000023,
+			);
+			name = Editor;
+			sourceTree = "<group>";
+		};
+		4F0000000000000000000008 = {
+			isa = PBXGroup;
+			children = (
+				4F0000000000000000000025,
+				4F0000000000000000000027,
+			);
+			name = WebView;
+			sourceTree = "<group>";
+		};
+		4F0000000000000000000009 = {
+			isa = PBXGroup;
+			children = (
+				4F0000000000000000000029,
+			);
+			name = Console;
+			sourceTree = "<group>";
+		};
+		4F000000000000000000000A = {
+			isa = PBXGroup;
+			children = (
+				4F000000000000000000002B,
+				4F000000000000000000002C,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		4F000000000000000000000C = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4F0000000000000000000016,
+				4F0000000000000000000018,
+				4F000000000000000000001A,
+				4F000000000000000000001C,
+				4F000000000000000000001E,
+				4F0000000000000000000020,
+				4F0000000000000000000022,
+				4F0000000000000000000024,
+				4F0000000000000000000026,
+				4F0000000000000000000028,
+				4F000000000000000000002A,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4F000000000000000000000E = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4F000000000000000000000D = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4F000000000000000000002D,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4F0000000000000000000002 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4F0000000000000000000014;
+			buildPhases = (
+				4F000000000000000000000E,
+				4F000000000000000000000C,
+				4F000000000000000000000D,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = iOSHTMLRunner;
+			packageProductDependencies = (
+			);
+			productName = iOSHTMLRunner;
+			productReference = 4F000000000000000000000B;
+			productType = "com.apple.product-type.application";
+		};
+		4F0000000000000000000001 = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					4F0000000000000000000002 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 4F0000000000000000000013;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 4F0000000000000000000003;
+			packageReferences = (
+			);
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4F0000000000000000000002,
+			);
+		};
+		4F0000000000000000000013 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4F000000000000000000000F,
+				4F0000000000000000000010,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4F0000000000000000000014 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4F0000000000000000000011,
+				4F0000000000000000000012,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4F000000000000000000000F = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		4F0000000000000000000010 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		4F0000000000000000000011 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = iOSHTMLRunner/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.iOSHTMLRunner;
+				PRODUCT_NAME = iOSHTMLRunner;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		4F0000000000000000000012 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = iOSHTMLRunner/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.iOSHTMLRunner;
+				PRODUCT_NAME = iOSHTMLRunner;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+	};
+}
