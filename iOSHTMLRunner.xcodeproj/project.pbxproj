@@ -415,4 +415,5 @@
 			name = Release;
 		};
 	};
+	rootObject = 4F0000000000000000000001 /* Project object */;
 }
