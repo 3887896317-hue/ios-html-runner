@@ -105,7 +105,7 @@ struct ContentView: View {
                 } label: {
                     VStack(alignment: .leading, spacing: 2) {
                         Text(file.name)
-                            .foregroundColor(.label)
+                            .foregroundColor(.primary)
                         Text("\(ByteCountFormatter.string(fromByteCount: file.size, countStyle: .file)) · \(dateFormatter.string(from: file.modifiedDate))")
                             .font(.caption)
                             .foregroundColor(.secondary)

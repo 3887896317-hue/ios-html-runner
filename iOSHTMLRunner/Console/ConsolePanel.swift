@@ -79,7 +79,7 @@ struct ConsolePanel: View {
                     .foregroundColor(levelColor(entry.level))
                     .font(.system(size: 11, weight: .semibold, design: .monospaced))
                 Text(entry.message)
-                    .foregroundColor(.label)
+                    .foregroundColor(.primary)
                     .font(.system(size: 12, design: .monospaced))
                 Spacer()
             }
